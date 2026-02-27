@@ -1,0 +1,1 @@
+SELECT * FROM doom UNION SELECT * FROM animal_crossing;
